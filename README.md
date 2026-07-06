@@ -26,9 +26,9 @@
 ### 🎬 Online Movie Ticket Management System
 - HTML
 - CSS
-- JavaScript
-- PHP
-- MySQL
+- Java
+- Maven
+- Gradle
 
 ### 📚 Online Book Store Management System
 - HTML
